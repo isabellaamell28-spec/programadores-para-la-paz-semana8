@@ -1,0 +1,5 @@
+1. No compartir datos personales  
+2. Usar contraseñas seguras  
+3. Proteger credenciales  
+4. Controlar accesos  
+5. Limitar permisos por roles
